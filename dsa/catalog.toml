@@ -266,3 +266,157 @@ minutes = 25
 priority = "B"
 prerequisites = "D06.L01"
 note = "d06_queues.md"
+
+[[exercise]]
+id = "D07.L01"
+package = "d07_searching"
+stem = "d07_l01_linear_search"
+title = "Linear search"
+level = "Beginner"
+minutes = 20
+priority = "B"
+prerequisites = "D02.L01"
+note = "d07_searching.md"
+
+[[exercise]]
+id = "D07.L02"
+package = "d07_searching"
+stem = "d07_l02_binary_search"
+title = "Binary search, iterative and recursive"
+level = "Intermediate"
+minutes = 40
+priority = "A"
+prerequisites = "D07.L01, D09.L01"
+note = "d07_searching.md"
+
+[[exercise]]
+id = "D07.L03"
+package = "d07_searching"
+stem = "d07_l03_exponential_search"
+title = "Exponential search"
+level = "Intermediate"
+minutes = 30
+priority = "B"
+prerequisites = "D07.L02"
+note = "d07_searching.md"
+
+[[exercise]]
+id = "D08.L01"
+package = "d08_sorting"
+stem = "d08_l01_elementary_sorts"
+title = "Bubble, selection and insertion sort"
+level = "Beginner"
+minutes = 45
+priority = "B"
+prerequisites = "D02.L01"
+note = "d08_sorting.md"
+
+[[exercise]]
+id = "D08.L02"
+package = "d08_sorting"
+stem = "d08_l02_merge_and_quick_sort"
+title = "Merge sort and quicksort"
+level = "Intermediate"
+minutes = 75
+priority = "A"
+prerequisites = "D09.L01, D08.L01"
+note = "d08_sorting.md"
+
+[[exercise]]
+id = "D08.L03"
+package = "d08_sorting"
+stem = "d08_l03_counting_sort"
+title = "Counting sort for a bounded integer domain"
+level = "Intermediate"
+minutes = 30
+priority = "B"
+prerequisites = "D08.L01"
+note = "d08_sorting.md"
+
+[[exercise]]
+id = "D09.L01"
+package = "d09_recursion"
+stem = "d09_l01_recursion_basics"
+title = "Base case, recursive case and the call stack"
+level = "Beginner"
+minutes = 30
+priority = "A"
+prerequisites = "D01.L01"
+note = "d09_recursion.md"
+
+[[exercise]]
+id = "D09.Q01"
+package = "d09_recursion"
+stem = "d09_q01_descending_sequence"
+title = "Numbers from n down to 1"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D09.L01"
+note = "d09_recursion.md"
+
+[[exercise]]
+id = "D09.Q02"
+package = "d09_recursion"
+stem = "d09_q02_sum_first_n"
+title = "Sum of the first n positive integers"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D09.L01"
+note = "d09_recursion.md"
+
+[[exercise]]
+id = "D09.Q03"
+package = "d09_recursion"
+stem = "d09_q03_count_digits"
+title = "Count the digits of an integer"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D09.L01"
+note = "d09_recursion.md"
+
+[[exercise]]
+id = "D09.Q04"
+package = "d09_recursion"
+stem = "d09_q04_power"
+title = "Recursive exponentiation and squaring"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D09.L01"
+note = "d09_recursion.md"
+
+[[exercise]]
+id = "D10.L01"
+package = "d10_hashing"
+stem = "d10_l01_hash_tables"
+title = "Hash tables with chaining and open addressing"
+level = "Intermediate"
+minutes = 45
+priority = "B"
+prerequisites = "D02.L01, P01.05"
+note = "d10_hashing.md"
+
+[[exercise]]
+id = "D10.L02"
+package = "d10_hashing"
+stem = "d10_l02_dict_and_set_operations"
+title = "dict, set, Counter and defaultdict in practice"
+level = "Beginner"
+minutes = 30
+priority = "A"
+prerequisites = "P01.04, P01.05"
+note = "d10_hashing.md"
+
+[[exercise]]
+id = "D10.Q01"
+package = "d10_hashing"
+stem = "d10_q01_first_non_repeating_character"
+title = "First non-repeating character"
+level = "Beginner"
+minutes = 15
+priority = "A"
+prerequisites = "D10.L02"
+note = "d10_hashing.md"

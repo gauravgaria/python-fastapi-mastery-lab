@@ -1,0 +1,20 @@
+["D10.L01"]
+hints = [
+    "Compare the stored key with ==; two different keys can share a slot.",
+    "In open addressing, a removed slot needs a special marker that lookups skip over.",
+    "On resize, every key must be placed again, because its slot depends on the table size.",
+]
+
+["D10.L02"]
+hints = [
+    "collections has Counter and defaultdict.",
+    "dict.fromkeys removes duplicates and keeps order; setdefault keeps the first value.",
+    "Use `key not in cache`: a stored None or 0 is a valid cached result.",
+]
+
+["D10.Q01"]
+hints = [
+    "You cannot know a character is unique until you have seen the whole string.",
+    "Count with Counter or a dict.",
+    "Loop over the original text a second time, not over the set of characters.",
+]

@@ -1,6 +1,6 @@
 import pytest
 
-from tests.dsa.helpers import calls
+from tests.dsa.helpers import calls, method_calls
 
 
 @pytest.mark.parametrize(
@@ -9,4 +9,5 @@ from tests.dsa.helpers import calls
 )
 def test_count_occurrences(impl, values, target, expected):
     assert impl.count_occurrences(values, target) == expected
-    assert not calls(impl.count_occurrences) & {"count", "Counter"}
+    assert "Counter" not in calls(impl.count_occurrences)
+    assert "count" not in method_calls(impl.count_occurrences)

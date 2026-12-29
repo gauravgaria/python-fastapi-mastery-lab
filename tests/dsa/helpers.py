@@ -43,6 +43,18 @@ def calls(obj: Callable[..., object]) -> set[str]:
     return names
 
 
+def method_calls(obj: Callable[..., object]) -> set[str]:
+    """Names of the methods called with attribute syntax, such as `items.sort()`.
+
+    Use this to forbid built-in methods, so that a helper function may share their name.
+    """
+    return {
+        node.func.attr
+        for node in ast.walk(_tree(obj))
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+    }
+
+
 def uses_slicing(obj: Callable[..., object]) -> bool:
     return any(
         isinstance(node, ast.Subscript) and isinstance(node.slice, ast.Slice)

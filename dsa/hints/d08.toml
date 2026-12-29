@@ -1,0 +1,20 @@
+["D08.L01"]
+hints = [
+    "Write the outer loop as \"which part is already sorted?\".",
+    "Increment the counter exactly once for every `<` between two items.",
+    "Insertion sort: remember the current item, shift larger ones right, then place it.",
+]
+
+["D08.L02"]
+hints = [
+    "Merge: repeatedly take the smaller front item; preferring the left on ties keeps order.",
+    "Three-way partition: move smaller items to the front and larger items to the back.",
+    "To avoid deep recursion, recurse only into the smaller partition and loop over the larger one.",
+]
+
+["D08.L03"]
+hints = [
+    "A list of max_value + 1 zeros is the count table.",
+    "Validate every key first: a negative index would silently wrap around in Python.",
+    "For stability, compute where each key's block starts, then place records in input order.",
+]

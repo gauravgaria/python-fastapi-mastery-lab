@@ -1,0 +1,19 @@
+["D07.L01"]
+hints = [
+    "enumerate gives index and value together.",
+    "Return inside the loop for the first match; return -1 after it.",
+]
+
+["D07.L02"]
+hints = [
+    "Keep low and high inclusive and loop while low <= high.",
+    "After checking mid, move past it: mid + 1 or mid - 1.",
+    "The recursive helper takes low and high; its base case is an empty range.",
+]
+
+["D07.L03"]
+hints = [
+    "The first probe is index 1, then keep doubling.",
+    "The lower end of the range is the previous bound, bound // 2.",
+    "Binary search with low and high inclusive; bisect_left also accepts lo and hi arguments.",
+]

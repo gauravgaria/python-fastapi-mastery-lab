@@ -89,3 +89,180 @@ priority = "A"
 prerequisites = "D03.L01"
 note = "d03_strings.md"
 variant_of = "C03"
+
+[[exercise]]
+id = "D04.L01"
+package = "d04_linked_lists"
+stem = "d04_l01_singly_linked_list"
+title = "Singly linked list"
+level = "Beginner"
+minutes = 45
+priority = "A"
+prerequisites = "D02.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.L02"
+package = "d04_linked_lists"
+stem = "d04_l02_circular_linked_list"
+title = "Circular singly linked list"
+level = "Intermediate"
+minutes = 30
+priority = "C"
+prerequisites = "D04.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.L03"
+package = "d04_linked_lists"
+stem = "d04_l03_doubly_linked_list"
+title = "Doubly linked list"
+level = "Intermediate"
+minutes = 35
+priority = "B"
+prerequisites = "D04.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.L04"
+package = "d04_linked_lists"
+stem = "d04_l04_circular_doubly_linked_list"
+title = "Circular doubly linked list"
+level = "Advanced"
+minutes = 30
+priority = "C"
+prerequisites = "D04.L02, D04.L03"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.Q01"
+package = "d04_linked_lists"
+stem = "d04_q01_middle_node"
+title = "Middle node of a linked list"
+level = "Beginner"
+minutes = 10
+priority = "A"
+prerequisites = "D04.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.Q02"
+package = "d04_linked_lists"
+stem = "d04_q02_count_circular_nodes"
+title = "Count the nodes of a circular list"
+level = "Beginner"
+minutes = 10
+priority = "C"
+prerequisites = "D04.L02"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.Q03"
+package = "d04_linked_lists"
+stem = "d04_q03_sum_list"
+title = "Sum of a linked list"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D04.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D04.Q04"
+package = "d04_linked_lists"
+stem = "d04_q04_min_and_max"
+title = "Minimum and maximum of a linked list"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D04.L01"
+note = "d04_linked_lists.md"
+
+[[exercise]]
+id = "D05.L01"
+package = "d05_stacks"
+stem = "d05_l01_stack_implementations"
+title = "A stack three ways"
+level = "Beginner"
+minutes = 35
+priority = "A"
+prerequisites = "D04.L01"
+note = "d05_stacks.md"
+
+[[exercise]]
+id = "D05.Q01"
+package = "d05_stacks"
+stem = "d05_q01_reverse_with_stack"
+title = "Reverse text using an explicit stack"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D05.L01"
+note = "d05_stacks.md"
+variant_of = "C01"
+
+[[exercise]]
+id = "D05.Q02"
+package = "d05_stacks"
+stem = "d05_q02_balanced_brackets"
+title = "Balanced bracket sequences"
+level = "Intermediate"
+minutes = 20
+priority = "A"
+prerequisites = "D05.L01"
+note = "d05_stacks.md"
+
+[[exercise]]
+id = "D05.Q03"
+package = "d05_stacks"
+stem = "d05_q03_undo_history"
+title = "Undo and redo with stacks"
+level = "Intermediate"
+minutes = 25
+priority = "B"
+prerequisites = "D05.L01"
+note = "d05_stacks.md"
+
+[[exercise]]
+id = "D06.L01"
+package = "d06_queues"
+stem = "d06_l01_queue_implementations"
+title = "FIFO queues and a ring buffer"
+level = "Intermediate"
+minutes = 50
+priority = "A"
+prerequisites = "D04.L01, D05.L01"
+note = "d06_queues.md"
+
+[[exercise]]
+id = "D06.Q01"
+package = "d06_queues"
+stem = "d06_q01_queue_from_two_stacks"
+title = "A queue built from two stacks"
+level = "Intermediate"
+minutes = 20
+priority = "A"
+prerequisites = "D05.L01, D06.L01"
+note = "d06_queues.md"
+
+[[exercise]]
+id = "D06.Q02"
+package = "d06_queues"
+stem = "d06_q02_reverse_first_k"
+title = "Reverse the first k items of a queue"
+level = "Intermediate"
+minutes = 25
+priority = "B"
+prerequisites = "D05.L01, D06.L01"
+note = "d06_queues.md"
+
+[[exercise]]
+id = "D06.Q03"
+package = "d06_queues"
+stem = "d06_q03_alternating_batch_service"
+title = "Serve a line from both ends in batches"
+level = "Intermediate"
+minutes = 25
+priority = "B"
+prerequisites = "D06.L01"
+note = "d06_queues.md"

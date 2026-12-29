@@ -1,0 +1,27 @@
+["D05.L01"]
+hints = [
+    "Pick one end of each container and use only that end.",
+    "For the linked stack, the head of the list is the cheapest place to add and remove.",
+    "pop on an empty linked stack must raise IndexError explicitly.",
+]
+
+["D05.Q01"]
+hints = [
+    "A Python list is already a stack.",
+    "Pop while the stack is not empty and collect the characters.",
+    "Join the collected characters once at the end.",
+]
+
+["D05.Q02"]
+hints = [
+    "Which opener must a closer match: the first one or the latest one?",
+    "Map each closer to its opener.",
+    "Fail on an empty stack or a mismatch, and remember to check for leftovers at the end.",
+]
+
+["D05.Q03"]
+hints = [
+    "Keep one stack of done operations and one of undone operations.",
+    "Store enough to reverse each operation: its kind and the characters involved.",
+    "Every new edit must clear the redo stack.",
+]

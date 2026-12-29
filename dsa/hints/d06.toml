@@ -1,0 +1,27 @@
+["D06.L01"]
+hints = [
+    "Decide which end adds and which end removes, then handle the empty case.",
+    "Ring buffer: store the head index and the size; the next free slot is (head + size) % capacity.",
+    "Draining with pop(0) moves n-1 items, then n-2, and so on.",
+]
+
+["D06.Q01"]
+hints = [
+    "One stack receives, the other serves.",
+    "Pouring one stack into another reverses the order.",
+    "Pour only when the serving stack is empty.",
+]
+
+["D06.Q02"]
+hints = [
+    "A stack reverses whatever you push into it.",
+    "After appending the reversed block at the back, the untouched items are at the front.",
+    "Move each of those len(queue) - k items from front to back once.",
+]
+
+["D06.Q03"]
+hints = [
+    "Use a deque so both ends are cheap.",
+    "Keep a boolean that says which end serves the current batch.",
+    "A batch takes min(batch, len(line)) items.",
+]

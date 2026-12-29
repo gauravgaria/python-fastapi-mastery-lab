@@ -21,8 +21,8 @@ import sys
 def test_answer(impl):
     assert impl.answer() == 42
 
-def test_questions_run_never_loads_solutions(impl, target):
-    if target == "questions":
+def test_questions_run_never_loads_solutions(impl, exercise_target):
+    if exercise_target == "questions":
         assert not [m for m in sys.modules if ".solutions" in m]
 """
 

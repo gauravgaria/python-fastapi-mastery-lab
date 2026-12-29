@@ -45,12 +45,13 @@ def pytest_report_header(config: pytest.Config) -> str:
 
 
 @pytest.fixture(scope="session")
-def target(request: pytest.FixtureRequest) -> str:
+def exercise_target(request: pytest.FixtureRequest) -> str:
+    # A distinctive name: tests may well parametrize an argument called "target".
     return request.config.getoption("--target")
 
 
 @pytest.fixture
-def impl(request: pytest.FixtureRequest, target: str) -> ModuleType:
+def impl(request: pytest.FixtureRequest, exercise_target: str) -> ModuleType:
     """The implementation module matching the requesting test file's name."""
     stem = exercise_stem(request.module.__name__)
-    return importlib.import_module(module_name_for(stem, target, ROOT))
+    return importlib.import_module(module_name_for(stem, exercise_target, ROOT))

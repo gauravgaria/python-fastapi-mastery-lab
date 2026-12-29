@@ -1,0 +1,13 @@
+["D01.L01"]
+hints = [
+    "Pick the one operation that repeats most and increment a counter exactly there.",
+    "For halving use a while loop; for pairs let the inner loop start at the outer index plus one.",
+    "Recursion: calls(n) = 1 + calls(n-1) + calls(n-2). Doubling: when size equals capacity, add size to the copies and double the capacity.",
+]
+
+["D01.L02"]
+hints = [
+    "text.split() already treats newlines and repeated spaces the same way.",
+    "Use `first, *rest = tokens`, `enumerate(..., start=1)` and `zip(..., strict=True)`.",
+    "Sort with key=lambda record: (-record[1], record[0]).",
+]

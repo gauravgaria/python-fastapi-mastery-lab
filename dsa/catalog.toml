@@ -1,0 +1,91 @@
+# Manifest of every DSA exercise group. Read by the integrity tests.
+# priority: A = 12-hour interview route, B = core, C = advanced.
+
+[[exercise]]
+id = "D01.L01"
+package = "d01_complexity_python"
+stem = "d01_l01_operation_counts"
+title = "Counting operations and growth rates"
+level = "Beginner"
+minutes = 30
+priority = "A"
+prerequisites = "none"
+note = "d01_complexity_python.md"
+
+[[exercise]]
+id = "D01.L02"
+package = "d01_complexity_python"
+stem = "d01_l02_python_idioms"
+title = "Input parsing and everyday Python idioms"
+level = "Beginner"
+minutes = 30
+priority = "B"
+prerequisites = "D01.L01, P01.01, P01.04, P02.01"
+note = "d01_complexity_python.md"
+
+[[exercise]]
+id = "D02.L01"
+package = "d02_arrays_lists"
+stem = "d02_l01_lists_and_arrays"
+title = "Python list versus typed array"
+level = "Beginner"
+minutes = 45
+priority = "A"
+prerequisites = "D01.L01"
+note = "d02_arrays_lists.md"
+
+[[exercise]]
+id = "D02.Q01"
+package = "d02_arrays_lists"
+stem = "d02_q01_maximum_without_max"
+title = "Largest value without the built-in max"
+level = "Beginner"
+minutes = 15
+priority = "A"
+prerequisites = "D02.L01"
+note = "d02_arrays_lists.md"
+
+[[exercise]]
+id = "D02.Q02"
+package = "d02_arrays_lists"
+stem = "d02_q02_count_occurrences"
+title = "Count occurrences of a target"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D02.L01"
+note = "d02_arrays_lists.md"
+
+[[exercise]]
+id = "D02.Q03"
+package = "d02_arrays_lists"
+stem = "d02_q03_reverse_in_place"
+title = "Reverse a list in place with two pointers"
+level = "Beginner"
+minutes = 15
+priority = "A"
+prerequisites = "D02.L01"
+note = "d02_arrays_lists.md"
+
+[[exercise]]
+id = "D03.L01"
+package = "d03_strings"
+stem = "d03_l01_string_operations"
+title = "Immutability, indexing, splitting and safe building"
+level = "Beginner"
+minutes = 35
+priority = "A"
+prerequisites = "D01.L01, P01.01"
+note = "d03_strings.md"
+
+[[exercise]]
+id = "D03.Q01"
+package = "d03_strings"
+stem = "d03_q01_vowels_and_consonants"
+title = "Count vowels and consonants"
+level = "Beginner"
+minutes = 25
+priority = "A"
+prerequisites = "D03.L01"
+note = "d03_strings.md"
+variant_of = "C03"

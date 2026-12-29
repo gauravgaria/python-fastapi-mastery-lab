@@ -1,0 +1,13 @@
+["D03.L01"]
+hints = [
+    "str methods return new strings; assign the result.",
+    "split() with no argument removes empty pieces; split(\",\") keeps them.",
+    "Replace a character by joining text[:index], the new character and text[index + 1:].",
+]
+
+["D03.Q01"]
+hints = [
+    "string.ascii_letters is exactly the alphabet this contract allows.",
+    "Count letters and vowels in one pass; consonants are the difference.",
+    "Do not rely on isalpha(): it accepts accented and non-Latin letters.",
+]

@@ -8,10 +8,11 @@ from pathlib import Path
 
 TARGETS = ("questions", "solutions")
 DEFAULT_TARGET = "solutions"
-SOLUTION_PACKAGES = ("labs.solutions", "coding_problems.solutions")
+SOLUTION_PACKAGES = ("labs.solutions", "coding_problems.solutions", "dsa.solutions")
 
 _LAB_STEM = re.compile(r"p(\d{2})_\d{2}_\w+")
 _CODING_STEM = re.compile(r"c\d{2}_\w+")
+_DSA_STEM = re.compile(r"d(\d{2})_[lq]\d{2}_\w+")
 
 
 def exercise_stem(test_module_name: str) -> str:
@@ -31,6 +32,10 @@ def module_name_for(stem: str, target: str, root: Path) -> str:
         found = list((root / "labs" / target).glob(f"p{match[1]}_*/{stem}.py"))
         if len(found) == 1:
             return f"labs.{target}.{found[0].parent.name}.{stem}"
+    elif match := _DSA_STEM.fullmatch(stem):
+        found = list((root / "dsa" / target).glob(f"d{match[1]}_*/{stem}.py"))
+        if len(found) == 1:
+            return f"dsa.{target}.{found[0].parent.name}.{stem}"
     raise LookupError(f"no {target} implementation found for exercise {stem!r}")
 
 

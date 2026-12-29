@@ -1,0 +1,164 @@
+["D13.L01"]
+hints = [
+    "Create an entry for every vertex before reading edges, so isolated ones appear.",
+    "For an undirected graph add the edge in both directions.",
+    "[[0] * n for _ in range(n)] makes separate rows; [[0] * n] * n repeats one row.",
+]
+
+["D13.L02"]
+hints = [
+    "Keep a set of visited vertices and check it before following an edge.",
+    "DFS uses a stack (or recursion); BFS uses a queue.",
+    "For components, launch a search from each vertex that no earlier search reached.",
+]
+
+["D13.L03"]
+hints = [
+    "Several sources are just several initial queue entries, all at distance 0.",
+    "With weights 0 and 1, where in the deque should a vertex reached for free go?",
+    "Update a distance whenever you find a cheaper one.",
+]
+
+["D13.L04"]
+hints = [
+    "\"Relaxing\" an edge means: if going through it is cheaper, update the target.",
+    "Dijkstra: pop the smallest tentative distance; ignore it if a better one is already known.",
+    "Bellman-Ford: after V - 1 full rounds, any further improvement means a negative cycle.",
+]
+
+["D13.L05"]
+hints = [
+    "The root is the item that is its own parent.",
+    "Union must link one root under the other.",
+    "Compress: after finding the root, set the parent of each visited item to it.",
+]
+
+["D13.L06"]
+hints = [
+    "Kruskal: which structure from D13.L05 tells you that an edge would close a cycle?",
+    "Prim: keep a heap of edges that leave the vertices already in the tree.",
+    "A disconnected graph needs no special case in Kruskal; Prim must restart.",
+]
+
+["D13.L07"]
+hints = [
+    "What are the vertices and what are the edges of each problem?",
+    "For the path, store the predecessor of every cell and walk back from the goal.",
+    "For the puzzle, a move swaps the blank with a neighbouring tile; keep boards as tuples.",
+]
+
+["D13.L08"]
+hints = [
+    "A vertex with no unfinished prerequisite can go next.",
+    "Count incoming edges and update the counts as you output vertices.",
+    "If you output fewer vertices than the graph has, there is a cycle.",
+]
+
+["D13.L09"]
+hints = [
+    "Obtain a topological order first; failing to order every vertex means a cycle.",
+    "Skip vertices that are still unreachable when you process them.",
+    "For counting, each edge passes the number of paths of its source to its target.",
+]
+
+["D13.Q01"]
+hints = [
+    "Every undirected edge appears twice; the way back is not a cycle.",
+    "Carry the parent with each vertex on the stack.",
+    "Run the search from every vertex not yet visited.",
+]
+
+["D13.Q02"]
+hints = [
+    "How many times do you have to start a new search?",
+    "Mark cells as visited as soon as you put them on the stack or queue.",
+    "Use an explicit stack or queue; recursion can overflow on a big island.",
+]
+
+["D13.Q03"]
+hints = [
+    "You need to find the copy of a node you have already met.",
+    "Use a dictionary whose keys are the original nodes.",
+    "Create a copy when a node is first discovered, then connect copies to copies.",
+]
+
+["D13.Q04"]
+hints = [
+    "Neighbours must get different colours.",
+    "Store the colour of each vertex; it also serves as the visited mark.",
+    "Do not stop after the first component.",
+]
+
+["D13.Q05"]
+hints = [
+    "Which way does each arrow point?",
+    "Courses with nothing left to wait for can be taken now.",
+    "If some course never becomes available, there is a cycle.",
+]
+
+["D13.Q06"]
+hints = [
+    "Remember the starting colour before painting anything.",
+    "Painting a cell also marks it as visited.",
+    "What happens if the new colour is the same as the old one?",
+]
+
+["D13.Q07"]
+hints = [
+    "Which structure from graph theory is a list of keys per room?",
+    "Keep the set of rooms already opened and a stack of rooms still to search.",
+]
+
+["D13.Q08"]
+hints = [
+    "When does a given vertex first receive the signal?",
+    "Compute all shortest distances and take the maximum.",
+    "Check that every vertex was reached.",
+]
+
+["D13.Q09"]
+hints = [
+    "Each equation gives an edge in two directions, with reciprocal weights.",
+    "A ratio is the product of the weights on a path.",
+    "An unreachable or unknown name means None.",
+]
+
+["D13.Q10"]
+hints = [
+    "Which vertices are obviously safe?",
+    "A vertex is safe once all of its successors are known to be safe.",
+    "Store the reverse edges and count the successors that are still undecided.",
+]
+
+["D13.Q11"]
+hints = [
+    "The number of flights matters, not only the total price.",
+    "After k rounds of relaxing all flights you know the best prices with at most k flights.",
+    "Each round must use the table from the previous round, not the one being updated.",
+]
+
+["D13.Q12"]
+hints = [
+    "The neighbours of city i are the positions of the ones in row i.",
+    "Count how many times a new search has to be started.",
+]
+
+["D13.Q13"]
+hints = [
+    "Turn the edge list into neighbour lists first.",
+    "A visited set stops the search from going round a cycle.",
+]
+
+["D13.Q14"]
+hints = [
+    "Start the search from all sources at once.",
+    "One BFS level corresponds to one minute.",
+    "Count the healthy cells; any left at the end means it is impossible.",
+]
+
+["D13.Q15"]
+hints = [
+    "There is only one path between two vertices of a tree.",
+    "Traverse from the root and ignore direction while moving.",
+    "Count the edges whose direction leads away from the root.",
+]

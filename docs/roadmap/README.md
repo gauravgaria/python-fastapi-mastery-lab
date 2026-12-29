@@ -4,6 +4,9 @@
 - [Curriculum crosswalk](curriculum_crosswalk.md)
 - [Progress](progress.md)
 - [PostgreSQL setup](postgresql_setup.md)
+- [DSA curriculum](dsa_curriculum.md): 13 modules, 95 exercise groups
+- [DSA source crosswalk](dsa_source_crosswalk.md)
+- [DSA progress](dsa_progress.md)
 
 Approved high-level phases. Detailed lesson plans are added per phase when work begins.
 
@@ -20,4 +23,5 @@ Approved high-level phases. Detailed lesson plans are added per phase when work 
 
 ## Status
 
-Practical exercises are built. Learner progress is tracked in [progress.md](progress.md).
+Practical exercises and the DSA bank are built. Learner progress is tracked in
+[progress.md](progress.md) and [dsa_progress.md](dsa_progress.md).

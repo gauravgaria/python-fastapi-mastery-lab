@@ -33,6 +33,7 @@ def test_questions_run_never_loads_solutions(impl, exercise_target):
         ("tests.labs.p01.test_p01_01_syntax", "p01_01_syntax"),
         ("tests.labs.p07.test_p07_03_isolation_postgres", "p07_03_isolation"),
         ("test_c01_reverse", "c01_reverse"),
+        ("tests.dsa.d11.test_d11_q01_window", "d11_q01_window"),
     ],
 )
 def test_exercise_stem(module_name: str, stem: str) -> None:
@@ -48,10 +49,23 @@ def test_unknown_target_and_exercise_are_rejected(tmp_path: Path) -> None:
 
 def test_blocker_rejects_only_solution_imports() -> None:
     blocker = SolutionImportBlocker()
-    for name in ("labs.solutions.x", "coding_problems.solutions.y"):
+    for name in ("labs.solutions.x", "coding_problems.solutions.y", "dsa.solutions.z"):
         with pytest.raises(ImportError):
             blocker.find_spec(name)
     assert blocker.find_spec("labs.questions.x") is None
+    assert blocker.find_spec("dsa.shared") is None
+
+
+@pytest.mark.parametrize("target", ["questions", "solutions"])
+def test_dsa_exercises_resolve_inside_their_module_package(tmp_path: Path, target: str) -> None:
+    package = tmp_path / "dsa" / target / "d11_patterns"
+    package.mkdir(parents=True)
+    (package / "d11_q01_window.py").touch()
+    assert module_name_for("d11_q01_window", target, tmp_path) == (
+        f"dsa.{target}.d11_patterns.d11_q01_window"
+    )
+    with pytest.raises(LookupError):
+        module_name_for("d12_q01_window", target, tmp_path)
 
 
 @pytest.fixture

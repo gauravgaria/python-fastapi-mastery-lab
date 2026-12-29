@@ -1,0 +1,52 @@
+["D04.L01"]
+hints = [
+    "Draw the nodes and arrows before and after each operation, including the empty and one-node cases.",
+    "To delete or insert in the middle, walk to the node just before the position.",
+    "Set the new node's next first, then redirect the predecessor; update tail and size last.",
+]
+
+["D04.L02"]
+hints = [
+    "With one node, its next is itself.",
+    "Adding at the front and at the back create the same links; only head or tail differs.",
+    "When removing the head, the tail must point at the new head.",
+]
+
+["D04.L03"]
+hints = [
+    "Every insert touches up to four references: two on the new node and one on each neighbour.",
+    "Treat a missing neighbour as \"update head\" or \"update tail\".",
+    "Write one private helper that links a node between two neighbours and reuse it.",
+]
+
+["D04.L04"]
+hints = [
+    "In a ring of one node, prev and next both point at the node itself.",
+    "Inserting before the head creates exactly the links needed for both prepend and append.",
+    "After unlinking, only head and tail may need to move.",
+]
+
+["D04.Q01"]
+hints = [
+    "Move one reference one step and another two steps per loop.",
+    "Check both fast and fast.next before stepping the fast reference.",
+    "With that loop condition, even lengths land on the second middle node automatically.",
+]
+
+["D04.Q02"]
+hints = [
+    "Start counting at one for the head and move to head.next.",
+    "Loop while the current node is not head, using `is not`.",
+]
+
+["D04.Q03"]
+hints = [
+    "Keep a total and a current node.",
+    "Loop while the current node is not None; long lists rule out recursion.",
+]
+
+["D04.Q04"]
+hints = [
+    "Initialise both answers from the first node.",
+    "Update both inside the same loop.",
+]

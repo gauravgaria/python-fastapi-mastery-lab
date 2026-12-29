@@ -1,0 +1,26 @@
+["D02.L01"]
+hints = [
+    "array(\"q\", values) builds the typed array; array(\"q\").itemsize is the size of one value.",
+    "Compute the shift count from len(values) and the index before you modify the list.",
+    "array raises TypeError for a wrong type and OverflowError for a number that does not fit.",
+]
+
+["D02.Q01"]
+hints = [
+    "Keep one variable holding the best value seen so far.",
+    "Start it at the first element, not at zero.",
+    "Handle the empty sequence before reading values[0].",
+]
+
+["D02.Q02"]
+hints = [
+    "One pass is enough; you never need to remember earlier items.",
+    "Either add 1 to a total inside an if, or sum a generator of comparisons.",
+]
+
+["D02.Q03"]
+hints = [
+    "Keep one index at each end.",
+    "Swap with tuple assignment, then move both indexes inwards.",
+    "Stop as soon as the indexes meet or cross.",
+]

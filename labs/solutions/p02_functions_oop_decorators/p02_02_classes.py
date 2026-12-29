@@ -46,12 +46,7 @@ class BankAccount:
         self.owner = owner
         self._balance = balance
         self.history: list[tuple[str, float]] = []
-        type(self)._increment_opened()
-
-    @classmethod
-    def _increment_opened(cls) -> None:
-        # Always write to BankAccount so subclasses share one counter.
-        BankAccount._accounts_opened += 1
+        BankAccount._accounts_opened += 1  # one counter, shared with subclasses
 
     @property
     def balance(self) -> float:

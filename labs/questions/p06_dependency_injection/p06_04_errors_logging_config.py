@@ -71,6 +71,7 @@ class Settings:
 
 
 def _error(status_code: int, code: str, message: str) -> JSONResponse:
+    """Build the error envelope (provided)."""
     return JSONResponse({"error": {"code": code, "message": message}}, status_code=status_code)
 
 

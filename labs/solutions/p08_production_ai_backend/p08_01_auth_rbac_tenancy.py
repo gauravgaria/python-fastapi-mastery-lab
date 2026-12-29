@@ -113,6 +113,7 @@ def decode_access_token(token: str, secret: str) -> Principal:
 
 
 def _unauthorized() -> HTTPException:
+    """The 401 response described in the header (provided)."""
     return HTTPException(
         status.HTTP_401_UNAUTHORIZED,
         "not authenticated",

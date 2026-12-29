@@ -38,11 +38,6 @@ class BankAccount:
         # TODO: validate first, then assign instance attributes and update the class counter
         raise NotImplementedError("P02.02 __init__: not implemented yet")
 
-    @classmethod
-    def _increment_opened(cls) -> None:
-        # Always write to BankAccount so subclasses share one counter.
-        BankAccount._accounts_opened += 1
-
     @property
     def balance(self) -> float:
         """The current balance (read-only)."""
@@ -67,10 +62,6 @@ class BankAccount:
         """
         # TODO: check every rule before changing any state
         raise NotImplementedError("P02.02 withdraw: not implemented yet")
-
-    def _require_valid(self, amount: float) -> None:
-        if not self.is_valid_amount(amount):
-            raise ValueError(f"invalid amount: {amount}")
 
     @staticmethod
     def is_valid_amount(amount: float) -> bool:

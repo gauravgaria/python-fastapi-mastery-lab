@@ -11,9 +11,14 @@ holds data you care about.
 ```bash
 docker run --name pfm-postgres --detach \
   -e POSTGRES_HOST_AUTH_METHOD=trust -e POSTGRES_DB=pfm_lab \
-  -p 127.0.0.1:55432:5432 postgres:17
-export LAB_POSTGRES_URL="postgresql+psycopg://postgres@localhost:55432/pfm_lab"
+  -p 127.0.0.1:55432:5432 postgres:17 &&
+export LAB_POSTGRES_URL="postgresql+psycopg://postgres@127.0.0.1:55432/pfm_lab"
 ```
+
+If Docker reports that the port is already allocated, another database is using it. Change
+`55432` in both places to a free port, and remove the unstarted container with
+`docker rm pfm-postgres`. Never point the URL at a server that holds other data. The server
+needs a few seconds to accept connections after it starts.
 
 `trust` disables password checks. The port is bound to `127.0.0.1` only, which makes this
 acceptable for a throwaway local database and nothing else.

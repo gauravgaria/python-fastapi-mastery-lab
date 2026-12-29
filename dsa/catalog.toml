@@ -786,3 +786,267 @@ minutes = 15
 priority = "B"
 prerequisites = "D12.L01"
 note = "d12_trees.md"
+
+[[exercise]]
+id = "D13.L01"
+package = "d13_graphs"
+stem = "d13_l01_graph_representations"
+title = "Adjacency lists, matrices and degrees"
+level = "Beginner"
+minutes = 30
+priority = "A"
+prerequisites = "D10.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L02"
+package = "d13_graphs"
+stem = "d13_l02_dfs_and_bfs"
+title = "Depth-first and breadth-first search"
+level = "Intermediate"
+minutes = 45
+priority = "A"
+prerequisites = "D13.L01, D09.L01, D06.L01"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L03"
+package = "d13_graphs"
+stem = "d13_l03_multi_source_and_zero_one_bfs"
+title = "Multi-source BFS and 0-1 BFS"
+level = "Intermediate"
+minutes = 40
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L04"
+package = "d13_graphs"
+stem = "d13_l04_shortest_paths"
+title = "Dijkstra, Bellman-Ford and Floyd-Warshall"
+level = "Advanced"
+minutes = 75
+priority = "B"
+prerequisites = "D13.L02, D13.L03"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L05"
+package = "d13_graphs"
+stem = "d13_l05_disjoint_set"
+title = "Disjoint set union"
+level = "Intermediate"
+minutes = 30
+priority = "B"
+prerequisites = "D13.L01"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L06"
+package = "d13_graphs"
+stem = "d13_l06_minimum_spanning_tree"
+title = "Minimum spanning tree with Prim and Kruskal"
+level = "Advanced"
+minutes = 45
+priority = "C"
+prerequisites = "D13.L05, D13.L04"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L07"
+package = "d13_graphs"
+stem = "d13_l07_state_space_search"
+title = "Searching implicit graphs: mazes and the 8-puzzle"
+level = "Advanced"
+minutes = 45
+priority = "C"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L08"
+package = "d13_graphs"
+stem = "d13_l08_topological_sort"
+title = "Topological order with Kahn's algorithm"
+level = "Intermediate"
+minutes = 25
+priority = "A"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.L09"
+package = "d13_graphs"
+stem = "d13_l09_dag_paths"
+title = "Shortest, longest and counted paths in a DAG"
+level = "Advanced"
+minutes = 40
+priority = "C"
+prerequisites = "D13.L08, D13.L04"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q01"
+package = "d13_graphs"
+stem = "d13_q01_cycle_in_undirected_graph"
+title = "Detect a cycle in an undirected graph"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q02"
+package = "d13_graphs"
+stem = "d13_q02_count_islands"
+title = "Count connected land areas in a grid"
+level = "Intermediate"
+minutes = 15
+priority = "A"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q03"
+package = "d13_graphs"
+stem = "d13_q03_clone_graph"
+title = "Deep copy a graph with cycles"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q04"
+package = "d13_graphs"
+stem = "d13_q04_bipartite"
+title = "Can the graph be split into two sides?"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q05"
+package = "d13_graphs"
+stem = "d13_q05_course_prerequisites"
+title = "Can all courses be completed?"
+level = "Intermediate"
+minutes = 10
+priority = "A"
+prerequisites = "D13.L08"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q06"
+package = "d13_graphs"
+stem = "d13_q06_flood_fill"
+title = "Flood fill"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q07"
+package = "d13_graphs"
+stem = "d13_q07_keys_and_rooms"
+title = "Can every room be entered?"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q08"
+package = "d13_graphs"
+stem = "d13_q08_network_delay"
+title = "Time for a signal to reach every vertex"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D13.L04"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q09"
+package = "d13_graphs"
+stem = "d13_q09_evaluate_ratios"
+title = "Evaluate ratios from known equations"
+level = "Advanced"
+minutes = 25
+priority = "C"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q10"
+package = "d13_graphs"
+stem = "d13_q10_eventual_safe_vertices"
+title = "Vertices that can never reach a cycle"
+level = "Intermediate"
+minutes = 20
+priority = "C"
+prerequisites = "D13.L08"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q11"
+package = "d13_graphs"
+stem = "d13_q11_cheapest_fare_with_stops"
+title = "Cheapest journey with limited stops"
+level = "Advanced"
+minutes = 25
+priority = "C"
+prerequisites = "D13.L04"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q12"
+package = "d13_graphs"
+stem = "d13_q12_count_provinces"
+title = "Count connected groups in a matrix"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D13.L01, D13.L05"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q13"
+package = "d13_graphs"
+stem = "d13_q13_path_exists"
+title = "Is there a path between two vertices?"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q14"
+package = "d13_graphs"
+stem = "d13_q14_spread_simulation"
+title = "Time for a spread to cover a grid"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D13.L03"
+note = "d13_graphs.md"
+
+[[exercise]]
+id = "D13.Q15"
+package = "d13_graphs"
+stem = "d13_q15_reorient_tree_edges"
+title = "Fewest edge reversals so every vertex reaches the root"
+level = "Intermediate"
+minutes = 15
+priority = "C"
+prerequisites = "D13.L02"
+note = "d13_graphs.md"

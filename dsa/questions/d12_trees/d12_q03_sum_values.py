@@ -24,7 +24,7 @@ from dsa.shared import TreeNode
 
 def sum_values(root: TreeNode | None) -> int:
     """Return the sum of all node values."""
-    # TODO: node value plus both subtree sums
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q03 sum_values: not implemented yet")
 
 

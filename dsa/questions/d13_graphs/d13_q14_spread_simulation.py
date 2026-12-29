@@ -27,7 +27,7 @@ from collections.abc import Sequence
 
 def minutes_to_spread(grid: Sequence[str]) -> int | None:
     """Return the minutes needed to reach every healthy cell, or None."""
-    # TODO: process one whole frontier per minute
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q14 minutes_to_spread: not implemented yet")
 
 

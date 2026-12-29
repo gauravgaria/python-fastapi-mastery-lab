@@ -24,7 +24,7 @@ from dsa.shared import ListNode
 
 def min_max(head: ListNode | None) -> tuple[int, int]:
     """Return the smallest and largest node values."""
-    # TODO: initialise from the head, after handling the empty list
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D04.Q04 min_max: not implemented yet")
 
 

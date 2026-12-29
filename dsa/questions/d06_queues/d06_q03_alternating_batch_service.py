@@ -31,13 +31,13 @@ from collections.abc import Sequence
 
 def service_order[T](items: Sequence[T], batch: int) -> list[T]:
     """Return the items in the order they are served."""
-    # TODO: a deque can give up items at both ends
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D06.Q03 service_order: not implemented yet")
 
 
 def last_served[T](items: Sequence[T], batch: int) -> T:
     """Return the item served last."""
-    # TODO: reuse the simulation and decide the empty case
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D06.Q03 last_served: not implemented yet")
 
 

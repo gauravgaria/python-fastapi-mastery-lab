@@ -26,7 +26,7 @@ Hints, one at a time (levels 1 to 3):
 
 def dedupe_sorted(values: list[int]) -> int:
     """Move the distinct values to the front and return how many there are."""
-    # TODO: compare each item with the last one you kept
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q03 dedupe_sorted: not implemented yet")
 
 

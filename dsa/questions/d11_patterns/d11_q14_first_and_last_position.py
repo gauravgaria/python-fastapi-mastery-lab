@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def search_range(values: Sequence[int], target: int) -> tuple[int, int]:
     """Return the first and last index of `target`, or (-1, -1)."""
-    # TODO: two boundary searches
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q14 search_range: not implemented yet")
 
 

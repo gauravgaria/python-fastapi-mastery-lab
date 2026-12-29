@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def count_islands(grid: Sequence[str]) -> int:
     """Return the number of 4-connected land areas."""
-    # TODO: flood each new land cell with an explicit stack
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q02 count_islands: not implemented yet")
 
 

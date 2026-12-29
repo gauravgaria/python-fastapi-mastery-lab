@@ -23,12 +23,11 @@ Hints, one at a time (levels 1 to 3):
 """
 
 from collections.abc import Sequence
-from itertools import combinations, pairwise
 
 
 def max_min_distance(positions: Sequence[int], count: int) -> int:
     """Return the best achievable minimum distance."""
-    # TODO: sort, test one distance greedily, binary search the largest that works
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q16 max_min_distance: not implemented yet")
 
 

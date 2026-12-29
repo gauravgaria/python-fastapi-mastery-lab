@@ -1,7 +1,7 @@
 """D07.L02: Binary search, iterative and recursive
 
 Level: Intermediate   Estimated time: 40 minutes   Priority: A
-Prerequisites: D07.L01, D09.L01
+Prerequisites: D09.L01
 Concept note: dsa/concepts/d07_searching.md
 
 Objective: halve a sorted range with exact boundaries, both iteratively and recursively, and

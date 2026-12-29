@@ -25,7 +25,7 @@ from dsa.shared import TreeNode
 
 def sum_left_leaves(root: TreeNode | None) -> int:
     """Return the sum of all left leaf values."""
-    # TODO: tell each recursive call whether it is a left child
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q10 sum_left_leaves: not implemented yet")
 
 

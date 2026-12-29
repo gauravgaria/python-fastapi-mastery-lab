@@ -26,13 +26,13 @@ Hints, one at a time (levels 1 to 3):
 
 def descending_sequence(n: int) -> list[int]:
     """Return the numbers n, n-1, ..., 1."""
-    # TODO: call yourself (or a nested helper) with a smaller n
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q01 descending_sequence: not implemented yet")
 
 
 def print_descending(n: int) -> None:
     """Print the sequence on one line."""
-    # TODO: reuse the pure function
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q01 print_descending: not implemented yet")
 
 

@@ -25,7 +25,7 @@ from dsa.shared import TreeNode
 
 def lowest_common_ancestor(root: TreeNode, first: int, second: int) -> TreeNode:
     """Return the node where the paths to the two values split."""
-    # TODO: compare both values with the current node
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q05 lowest_common_ancestor: not implemented yet")
 
 

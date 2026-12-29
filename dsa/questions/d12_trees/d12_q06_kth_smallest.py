@@ -25,7 +25,7 @@ from dsa.shared import TreeNode
 
 def kth_smallest(root: TreeNode | None, k: int) -> int:
     """Return the k-th smallest value (1-based)."""
-    # TODO: iterative inorder, counting the nodes you pop
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q06 kth_smallest: not implemented yet")
 
 

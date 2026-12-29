@@ -25,7 +25,7 @@ from collections.abc import Sequence
 
 def find_max(values: Sequence[int]) -> int:
     """Return the largest value."""
-    # TODO: what should the starting value be when every number is negative?
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D02.Q01 find_max: not implemented yet")
 
 

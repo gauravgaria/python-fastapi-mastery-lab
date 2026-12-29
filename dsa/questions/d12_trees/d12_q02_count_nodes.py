@@ -24,7 +24,7 @@ from dsa.shared import TreeNode
 
 def count_nodes(root: TreeNode | None) -> int:
     """Return the number of nodes."""
-    # TODO: one for this node plus both subtrees
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q02 count_nodes: not implemented yet")
 
 

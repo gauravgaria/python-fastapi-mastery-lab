@@ -26,7 +26,7 @@ from collections import Counter
 
 def first_non_repeating(text: str) -> str | None:
     """Return the first character that appears once, or None."""
-    # TODO: count first, then scan again
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D10.Q01 first_non_repeating: not implemented yet")
 
 

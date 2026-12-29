@@ -26,7 +26,7 @@ from dsa.shared import ListNode
 
 def find_midpoint(head: ListNode | None) -> ListNode | None:
     """Return the middle node (the second one for even lengths)."""
-    # TODO: two references moving at different speeds
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D04.Q01 find_midpoint: not implemented yet")
 
 

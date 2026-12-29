@@ -29,7 +29,7 @@ VOWELS = frozenset("aeiou")
 
 def count_vowels_and_consonants(text: str) -> tuple[int, int]:
     """Return how many English vowels and consonants `text` contains."""
-    # TODO: decide first whether a character counts at all
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D03.Q01 count_vowels_and_consonants: not implemented yet")
 
 

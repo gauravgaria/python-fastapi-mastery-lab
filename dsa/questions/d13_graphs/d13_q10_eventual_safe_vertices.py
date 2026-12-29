@@ -25,7 +25,7 @@ from dsa.shared import Adjacency
 
 def eventual_safe_vertices(graph: Adjacency) -> list[int]:
     """Return the sorted vertices from which every path terminates."""
-    # TODO: start at the sinks and walk the edges backwards
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q10 eventual_safe_vertices: not implemented yet")
 
 

@@ -27,7 +27,7 @@ from collections.abc import Sequence
 
 def min_reversals(vertex_count: int, edges: Sequence[tuple[int, int]], root: int) -> int:
     """Return the number of edges pointing away from the root."""
-    # TODO: store each edge in both directions with a cost of 1 for the original one
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q15 min_reversals: not implemented yet")
 
 

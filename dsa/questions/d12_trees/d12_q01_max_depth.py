@@ -25,7 +25,7 @@ from dsa.shared import TreeNode
 
 def max_depth(root: TreeNode | None) -> int:
     """Return the longest root-to-leaf path length in nodes."""
-    # TODO: one plus the deeper side
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q01 max_depth: not implemented yet")
 
 

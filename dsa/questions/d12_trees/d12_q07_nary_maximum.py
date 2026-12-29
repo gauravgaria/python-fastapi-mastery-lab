@@ -24,7 +24,7 @@ from dsa.shared import NaryNode
 
 def nary_max(root: NaryNode | None) -> int:
     """Return the largest value in the tree."""
-    # TODO: compare the node with the best of every child
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q07 nary_max: not implemented yet")
 
 

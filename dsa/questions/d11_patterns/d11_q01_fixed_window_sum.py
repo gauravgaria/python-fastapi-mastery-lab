@@ -25,7 +25,7 @@ from collections.abc import Sequence
 
 def max_window_sum(values: Sequence[int], size: int) -> int:
     """Return the largest sum of `size` adjacent values."""
-    # TODO: build the first window, then slide: add the new value, drop the old one
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q01 max_window_sum: not implemented yet")
 
 

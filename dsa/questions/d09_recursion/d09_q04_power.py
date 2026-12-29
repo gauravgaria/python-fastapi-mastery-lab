@@ -26,13 +26,13 @@ Hints, one at a time (levels 1 to 3):
 
 def power(base: float, exponent: int) -> float:
     """Return base to the exponent with linear recursion."""
-    # TODO: handle the negative exponent first
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q04 power: not implemented yet")
 
 
 def fast_power(base: float, exponent: int) -> float:
     """Return base to the exponent by repeated squaring."""
-    # TODO: compute the half result once, then square it
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q04 fast_power: not implemented yet")
 
 

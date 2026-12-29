@@ -27,7 +27,7 @@ def path_exists(
     vertex_count: int, edges: Sequence[tuple[int, int]], source: int, destination: int
 ) -> bool:
     """Return True if the two vertices are connected."""
-    # TODO: validate, build both directions, search
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q13 path_exists: not implemented yet")
 
 

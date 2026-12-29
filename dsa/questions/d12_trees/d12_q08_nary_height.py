@@ -25,7 +25,7 @@ from dsa.shared import NaryNode
 
 def nary_height(root: NaryNode | None) -> int:
     """Return the number of edges on the longest downward path."""
-    # TODO: max accepts a default for an empty sequence
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q08 nary_height: not implemented yet")
 
 

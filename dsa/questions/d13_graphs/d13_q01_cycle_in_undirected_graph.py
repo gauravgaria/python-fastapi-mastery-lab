@@ -26,7 +26,7 @@ from dsa.shared import Adjacency
 
 def has_cycle_undirected(graph: Adjacency) -> bool:
     """Return True if the undirected graph contains a cycle."""
-    # TODO: check symmetry, then search every component while remembering parents
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q01 has_cycle_undirected: not implemented yet")
 
 

@@ -25,7 +25,7 @@ from dsa.shared import ListNode
 
 def cycle_entry(head: ListNode | None) -> ListNode | None:
     """Return the node at which the cycle starts, or None."""
-    # TODO: after the two meet, walk one pointer from head and one from the meeting point
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q07 cycle_entry: not implemented yet")
 
 

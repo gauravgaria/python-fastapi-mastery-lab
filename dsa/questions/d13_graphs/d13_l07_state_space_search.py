@@ -26,7 +26,7 @@ Hints, one at a time (levels 1 to 3):
 """
 
 from collections import deque
-from collections.abc import Iterator, Sequence
+from collections.abc import Sequence
 
 GOAL = (1, 2, 3, 4, 5, 6, 7, 8, 0)
 

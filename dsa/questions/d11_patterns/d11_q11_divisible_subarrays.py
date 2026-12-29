@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def count_divisible_subarrays(values: Sequence[int], divisor: int) -> int:
     """Return how many contiguous subarrays have a sum divisible by `divisor`."""
-    # TODO: two prefixes with the same remainder enclose a divisible range
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q11 count_divisible_subarrays: not implemented yet")
 
 

@@ -27,7 +27,7 @@ from dsa.shared import ListNode
 
 def count_circular_nodes(head: ListNode | None) -> int:
     """Return the number of nodes in the ring."""
-    # TODO: stop when you are back at head, by identity
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D04.Q02 count_circular_nodes: not implemented yet")
 
 

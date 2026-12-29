@@ -28,7 +28,7 @@ from collections.abc import Sequence
 
 def earliest_group_day(bloom_days: Sequence[int], groups: int, group_size: int) -> int | None:
     """Return the first day on which the groups can be formed, or None."""
-    # TODO: write a yes/no test for one day, then binary search the day
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q15 earliest_group_day: not implemented yet")
 
 

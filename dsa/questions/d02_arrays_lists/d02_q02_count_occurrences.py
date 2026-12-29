@@ -24,7 +24,7 @@ from collections.abc import Sequence
 
 def count_occurrences(values: Sequence[int], target: int) -> int:
     """Return the number of items equal to `target`."""
-    # TODO: a generator of booleans can be summed
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D02.Q02 count_occurrences: not implemented yet")
 
 

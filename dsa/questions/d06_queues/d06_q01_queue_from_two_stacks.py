@@ -33,22 +33,22 @@ class TwoStackQueue:
 
     def enqueue(self, value: int) -> None:
         """Add at the back."""
-        # TODO: one push
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D06.Q01 TwoStackQueue.enqueue: not implemented yet")
 
     def dequeue(self) -> int:
         """Remove and return the oldest value."""
-        # TODO: peek prepares the outbox
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D06.Q01 TwoStackQueue.dequeue: not implemented yet")
 
     def peek(self) -> int:
         """Return the oldest value."""
-        # TODO: refill the outbox only when it is empty
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D06.Q01 TwoStackQueue.peek: not implemented yet")
 
     def __len__(self) -> int:
         """Return the number of values."""
-        # TODO: both stacks hold items
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D06.Q01 TwoStackQueue.__len__: not implemented yet")
 
 

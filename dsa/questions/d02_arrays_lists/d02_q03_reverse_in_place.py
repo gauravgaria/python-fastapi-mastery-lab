@@ -23,7 +23,7 @@ Hints, one at a time (levels 1 to 3):
 
 def reverse_in_place(values: list[int]) -> None:
     """Reverse `values` without creating another list."""
-    # TODO: two indexes that move towards each other
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D02.Q03 reverse_in_place: not implemented yet")
 
 

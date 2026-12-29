@@ -24,19 +24,19 @@ Hints, one at a time (levels 1 to 3):
 
 def sum_recursive(n: int) -> int:
     """Return 1 + ... + n recursively."""
-    # TODO: n plus the sum for n - 1
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q02 sum_recursive: not implemented yet")
 
 
 def sum_iterative(n: int) -> int:
     """Return 1 + ... + n with a loop."""
-    # TODO: accumulate over a range
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q02 sum_iterative: not implemented yet")
 
 
 def sum_formula(n: int) -> int:
     """Return 1 + ... + n in constant time."""
-    # TODO: pair the first and last terms
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q02 sum_formula: not implemented yet")
 
 

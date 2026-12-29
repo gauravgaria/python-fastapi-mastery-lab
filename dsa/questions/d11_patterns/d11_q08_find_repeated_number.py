@@ -28,7 +28,7 @@ from collections.abc import Sequence
 
 def find_repeated_number(values: Sequence[int]) -> int:
     """Return the number that appears more than once."""
-    # TODO: follow index -> values[index] and look for the start of the cycle
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q08 find_repeated_number: not implemented yet")
 
 

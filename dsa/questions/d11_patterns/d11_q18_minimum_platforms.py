@@ -27,7 +27,7 @@ from collections.abc import Sequence
 
 def min_platforms(arrivals: Sequence[int], departures: Sequence[int]) -> int:
     """Return the peak number of trains present at once."""
-    # TODO: sweep the sorted times and keep a running count
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q18 min_platforms: not implemented yet")
 
 

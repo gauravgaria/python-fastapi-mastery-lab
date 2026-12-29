@@ -26,7 +26,7 @@ from dsa.shared import Adjacency
 
 def is_bipartite(graph: Adjacency) -> bool:
     """Return True if the graph is two-colourable."""
-    # TODO: assign alternating colours and look for a conflict
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q04 is_bipartite: not implemented yet")
 
 

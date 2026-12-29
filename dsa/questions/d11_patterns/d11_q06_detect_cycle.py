@@ -26,7 +26,7 @@ from dsa.shared import ListNode
 
 def has_cycle(head: ListNode | None) -> bool:
     """Return True if the list loops back on itself."""
-    # TODO: two references at different speeds meet only if there is a cycle
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q06 has_cycle: not implemented yet")
 
 

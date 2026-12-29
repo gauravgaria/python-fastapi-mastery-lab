@@ -28,7 +28,7 @@ from dsa.shared import WeightedAdjacency
 
 def max_delay(graph: WeightedAdjacency, source: int) -> int | None:
     """Return the largest shortest-path time from `source`, or None."""
-    # TODO: Dijkstra, then check that every vertex was settled
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q08 max_delay: not implemented yet")
 
 

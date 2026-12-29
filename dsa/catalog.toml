@@ -286,7 +286,7 @@ title = "Binary search, iterative and recursive"
 level = "Intermediate"
 minutes = 40
 priority = "A"
-prerequisites = "D07.L01, D09.L01"
+prerequisites = "D09.L01"
 note = "d07_searching.md"
 
 [[exercise]]
@@ -319,7 +319,7 @@ title = "Merge sort and quicksort"
 level = "Intermediate"
 minutes = 75
 priority = "A"
-prerequisites = "D09.L01, D08.L01"
+prerequisites = "D09.L01"
 note = "d08_sorting.md"
 
 [[exercise]]

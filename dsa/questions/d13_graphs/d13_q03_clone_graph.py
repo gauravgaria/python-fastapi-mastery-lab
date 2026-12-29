@@ -27,7 +27,7 @@ from dsa.shared import GraphNode
 
 def clone_graph(node: GraphNode | None) -> GraphNode | None:
     """Return a deep copy of the graph reachable from `node`."""
-    # TODO: a dict from original to copy, filled as nodes are discovered
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q03 clone_graph: not implemented yet")
 
 

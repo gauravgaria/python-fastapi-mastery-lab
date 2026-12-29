@@ -26,7 +26,7 @@ from collections import Counter
 
 def find_anagram_windows(text: str, pattern: str) -> list[int]:
     """Return the start indexes of substrings that rearrange `pattern`."""
-    # TODO: compare two frequency tables while the window slides
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q02 find_anagram_windows: not implemented yet")
 
 

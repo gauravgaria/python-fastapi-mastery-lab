@@ -27,7 +27,7 @@ from dsa.shared import TreeNode
 
 def is_valid_bst(root: TreeNode | None) -> bool:
     """Return True if the tree satisfies the search-tree ordering."""
-    # TODO: carry a lower and an upper bound down the tree
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q04 is_valid_bst: not implemented yet")
 
 

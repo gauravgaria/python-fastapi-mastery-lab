@@ -25,7 +25,7 @@ from dsa.shared import ListNode
 
 def sum_list(head: ListNode | None) -> int:
     """Return the sum of all node values."""
-    # TODO: iterate, do not recurse
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D04.Q03 sum_list: not implemented yet")
 
 

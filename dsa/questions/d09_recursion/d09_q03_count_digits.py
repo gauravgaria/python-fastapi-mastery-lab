@@ -23,7 +23,7 @@ Hints, one at a time (levels 1 to 3):
 
 def count_digits(number: int) -> int:
     """Return how many decimal digits `number` has."""
-    # TODO: remove the last digit with // 10
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D09.Q03 count_digits: not implemented yet")
 
 

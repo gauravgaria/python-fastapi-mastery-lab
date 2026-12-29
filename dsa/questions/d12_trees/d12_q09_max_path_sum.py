@@ -27,7 +27,7 @@ from dsa.shared import TreeNode
 
 def max_path_sum(root: TreeNode | None) -> int:
     """Return the largest sum of any path."""
-    # TODO: a helper returns the best downward sum and records the best bent path
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D12.Q09 max_path_sum: not implemented yet")
 
 

@@ -25,7 +25,7 @@ from collections.abc import Sequence
 
 def longest_balanced_binary(values: Sequence[int]) -> int:
     """Return the length of the longest range with equal zeros and ones."""
-    # TODO: treat 0 as -1 and remember where each running balance first appeared
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q10 longest_balanced_binary: not implemented yet")
 
 

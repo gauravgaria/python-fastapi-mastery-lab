@@ -28,7 +28,7 @@ from collections.abc import Sequence
 
 def top_k_frequent(items: Sequence[str], k: int) -> list[str]:
     """Return the `k` most frequent items with alphabetical tie breaking."""
-    # TODO: count, then select with a key that encodes both rules
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q12 top_k_frequent: not implemented yet")
 
 

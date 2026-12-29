@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def can_reach_end(jumps: Sequence[int]) -> bool:
     """Return True if the last index is reachable from index 0."""
-    # TODO: track the furthest index you can get to
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q19 can_reach_end: not implemented yet")
 
 

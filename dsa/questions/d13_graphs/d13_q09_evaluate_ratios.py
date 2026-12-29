@@ -32,7 +32,7 @@ def evaluate_ratios(
     queries: Sequence[tuple[str, str]],
 ) -> list[float | None]:
     """Return the value of every queried ratio, or None."""
-    # TODO: build edges in both directions, then search from the numerator
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q09 evaluate_ratios: not implemented yet")
 
 

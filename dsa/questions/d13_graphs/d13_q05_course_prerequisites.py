@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def can_finish(course_count: int, prerequisites: Sequence[tuple[int, int]]) -> bool:
     """Return True if no course depends on itself through a cycle."""
-    # TODO: count unmet requirements and release courses as they become free
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q05 can_finish: not implemented yet")
 
 

@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def count_provinces(matrix: Sequence[Sequence[int]]) -> int:
     """Return the number of connected groups."""
-    # TODO: each search from an unvisited city finds one group
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q12 count_provinces: not implemented yet")
 
 

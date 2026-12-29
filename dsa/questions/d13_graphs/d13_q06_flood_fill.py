@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def flood_fill(image: Sequence[Sequence[int]], row: int, col: int, color: int) -> list[list[int]]:
     """Return a repainted copy of the image."""
-    # TODO: copy each row, then spread through cells of the original colour
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q06 flood_fill: not implemented yet")
 
 

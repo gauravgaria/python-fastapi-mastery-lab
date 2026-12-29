@@ -34,7 +34,7 @@ def cheapest_fare(
     max_stops: int,
 ) -> int | None:
     """Return the cheapest price within the stop limit, or None."""
-    # TODO: one relaxation round per flight allowed, reading the previous round
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q11 cheapest_fare: not implemented yet")
 
 

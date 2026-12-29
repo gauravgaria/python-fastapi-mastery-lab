@@ -23,12 +23,11 @@ Hints, one at a time (levels 1 to 3):
 """
 
 from collections.abc import Sequence
-from itertools import combinations, pairwise
 
 
 def select_intervals(intervals: Sequence[tuple[int, int]]) -> list[tuple[int, int]]:
     """Return a maximum set of non-overlapping intervals, ordered by end."""
-    # TODO: which interval should you take first to leave the most room?
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q17 select_intervals: not implemented yet")
 
 

@@ -27,7 +27,7 @@ from collections.abc import Sequence
 
 def two_sum_sorted(numbers: Sequence[int], target: int) -> tuple[int, int] | None:
     """Return the index pair described above."""
-    # TODO: start at both ends; the comparison with target says which end to move
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q05 two_sum_sorted: not implemented yet")
 
 

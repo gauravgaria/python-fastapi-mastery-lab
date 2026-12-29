@@ -24,7 +24,7 @@ Hints, one at a time (levels 1 to 3):
 
 def reverse_with_stack(text: str) -> str:
     """Reverse `text` with an explicit stack."""
-    # TODO: push everything, then pop everything
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D05.Q01 reverse_with_stack: not implemented yet")
 
 

@@ -22,12 +22,11 @@ Hints, one at a time (levels 1 to 3):
 """
 
 from collections.abc import Sequence
-from itertools import combinations
 
 
 def zero_sum_triplets(values: Sequence[int]) -> list[tuple[int, int, int]]:
     """Return the distinct ascending triplets that sum to zero."""
-    # TODO: sort, fix one value, then search the rest with two pointers
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q04 zero_sum_triplets: not implemented yet")
 
 

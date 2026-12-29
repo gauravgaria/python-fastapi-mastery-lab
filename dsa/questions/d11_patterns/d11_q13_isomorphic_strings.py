@@ -23,7 +23,7 @@ Hints, one at a time (levels 1 to 3):
 
 def is_isomorphic(first: str, second: str) -> bool:
     """Return True if a one-to-one character mapping turns `first` into `second`."""
-    # TODO: one dictionary per direction, and both must stay consistent
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q13 is_isomorphic: not implemented yet")
 
 

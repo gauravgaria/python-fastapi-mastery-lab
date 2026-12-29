@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def can_visit_all_rooms(rooms: Sequence[Sequence[int]]) -> bool:
     """Return True if every room is reachable from room 0."""
-    # TODO: search from room 0 and compare the visited count with the room count
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D13.Q07 can_visit_all_rooms: not implemented yet")
 
 

@@ -26,7 +26,7 @@ from collections import deque
 
 def reverse_first_k(queue: deque[int], k: int) -> None:
     """Reverse the first `k` items of `queue` in place."""
-    # TODO: stack the first k, put them back, then rotate the rest
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D06.Q02 reverse_first_k: not implemented yet")
 
 

@@ -42,22 +42,22 @@ class UndoHistory:
 
     def type_text(self, addition: str) -> None:
         """Append text and record it."""
-        # TODO: record what was added
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D05.Q03 UndoHistory.type_text: not implemented yet")
 
     def delete(self, count: int) -> str:
         """Delete from the end and return the removed text."""
-        # TODO: record what was removed so that it can be restored
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D05.Q03 UndoHistory.delete: not implemented yet")
 
     def undo(self) -> bool:
         """Reverse the latest operation."""
-        # TODO: move the entry to the redo stack and apply its inverse
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D05.Q03 UndoHistory.undo: not implemented yet")
 
     def redo(self) -> bool:
         """Reapply the latest undone operation."""
-        # TODO: the mirror image of undo
+        # TODO: your solution (stuck? see the hint command at the top of this file)
         raise NotImplementedError("D05.Q03 UndoHistory.redo: not implemented yet")
 
 

@@ -26,7 +26,7 @@ from collections.abc import Sequence
 
 def count_subarrays_with_sum(values: Sequence[int], target: int) -> int:
     """Return how many contiguous subarrays sum to `target`."""
-    # TODO: for each running total, how many earlier totals are exactly target smaller?
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D11.Q09 count_subarrays_with_sum: not implemented yet")
 
 

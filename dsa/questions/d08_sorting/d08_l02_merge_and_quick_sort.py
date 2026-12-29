@@ -1,7 +1,7 @@
 """D08.L02: Merge sort and quicksort
 
 Level: Intermediate   Estimated time: 75 minutes   Priority: A
-Prerequisites: D09.L01, D08.L01
+Prerequisites: D09.L01
 Concept note: dsa/concepts/d08_sorting.md
 
 Objective: implement divide and conquer sorting and state each invariant.

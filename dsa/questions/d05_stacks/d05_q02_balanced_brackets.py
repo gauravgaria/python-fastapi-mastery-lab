@@ -25,7 +25,7 @@ PAIRS = {")": "(", "]": "[", "}": "{"}
 
 def is_balanced(text: str) -> bool:
     """Return True if the brackets in `text` are properly nested."""
-    # TODO: push openers; on a closer compare with the top
+    # TODO: your solution (stuck? see the hint command at the top of this file)
     raise NotImplementedError("D05.Q02 is_balanced: not implemented yet")
 
 

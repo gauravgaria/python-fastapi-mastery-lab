@@ -26,7 +26,6 @@ Hints, one at a time (levels 1 to 3):
 """
 
 import math
-from collections.abc import Callable
 
 from dsa.shared import WeightedAdjacency
 

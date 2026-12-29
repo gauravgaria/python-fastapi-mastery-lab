@@ -632,3 +632,157 @@ minutes = 15
 priority = "B"
 prerequisites = "D02.L01"
 note = "d11_greedy.md"
+
+[[exercise]]
+id = "D12.L01"
+package = "d12_trees"
+stem = "d12_l01_tree_traversals"
+title = "Tree terminology and traversals"
+level = "Beginner"
+minutes = 45
+priority = "A"
+prerequisites = "D09.L01, D06.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.L02"
+package = "d12_trees"
+stem = "d12_l02_binary_search_tree"
+title = "Binary search tree insert, search and delete"
+level = "Intermediate"
+minutes = 60
+priority = "A"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.L03"
+package = "d12_trees"
+stem = "d12_l03_nary_tree"
+title = "N-ary tree with depth-first and breadth-first traversal"
+level = "Beginner"
+minutes = 20
+priority = "B"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.L04"
+package = "d12_trees"
+stem = "d12_l04_tree_dp"
+title = "Aggregating subtree state in postorder"
+level = "Advanced"
+minutes = 25
+priority = "C"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q01"
+package = "d12_trees"
+stem = "d12_q01_max_depth"
+title = "Maximum depth of a binary tree"
+level = "Beginner"
+minutes = 10
+priority = "A"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q02"
+package = "d12_trees"
+stem = "d12_q02_count_nodes"
+title = "Count the nodes of a binary tree"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q03"
+package = "d12_trees"
+stem = "d12_q03_sum_values"
+title = "Sum of all values in a binary tree"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D12.L01"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q04"
+package = "d12_trees"
+stem = "d12_q04_validate_bst"
+title = "Is this a binary search tree?"
+level = "Intermediate"
+minutes = 20
+priority = "A"
+prerequisites = "D12.L02"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q05"
+package = "d12_trees"
+stem = "d12_q05_lowest_common_ancestor"
+title = "Lowest common ancestor in a binary search tree"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D12.L02"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q06"
+package = "d12_trees"
+stem = "d12_q06_kth_smallest"
+title = "Kth smallest value in a binary search tree"
+level = "Intermediate"
+minutes = 20
+priority = "B"
+prerequisites = "D12.L02"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q07"
+package = "d12_trees"
+stem = "d12_q07_nary_maximum"
+title = "Largest value in an N-ary tree"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D12.L03"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q08"
+package = "d12_trees"
+stem = "d12_q08_nary_height"
+title = "Height of an N-ary tree"
+level = "Beginner"
+minutes = 10
+priority = "B"
+prerequisites = "D12.L03"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q09"
+package = "d12_trees"
+stem = "d12_q09_max_path_sum"
+title = "Maximum path sum in a binary tree"
+level = "Advanced"
+minutes = 30
+priority = "C"
+prerequisites = "D12.L04"
+note = "d12_trees.md"
+
+[[exercise]]
+id = "D12.Q10"
+package = "d12_trees"
+stem = "d12_q10_sum_left_leaves"
+title = "Sum of the left leaves"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D12.L01"
+note = "d12_trees.md"

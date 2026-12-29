@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from dsa.shared import build_linked_list
+from dsa.shared import build_linked_list, build_tree
 from tests.target_support import module_name_for
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -92,6 +92,10 @@ CASES: dict[str, tuple[str, Callable[[], Iterable[tuple]]]] = {
         lambda: [([900, 940, 950], [910, 1200, 1120]), ([], [])],
     ),
     "d11_q19_can_reach_end": ("can_reach_end", lambda: [([2, 3, 1, 1, 4],), ([3, 2, 1, 0, 4],)]),
+    "d12_q06_kth_smallest": (
+        "kth_smallest",
+        lambda: [(build_tree([3, 1, 4, None, 2]), k) for k in range(1, 5)],
+    ),
 }
 
 

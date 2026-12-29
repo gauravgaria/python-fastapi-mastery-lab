@@ -1,0 +1,89 @@
+["D12.L01"]
+hints = [
+    "Write preorder first; inorder and postorder only move one line.",
+    "Iterative inorder: keep going left while pushing, then pop, record and go right.",
+    "For level order, process exactly len(queue) nodes in each round.",
+]
+
+["D12.L02"]
+hints = [
+    "Insert and search walk the same path.",
+    "Let a delete helper return the new root of the subtree it was given.",
+    "Two children: borrow the smallest value of the right subtree, then delete it there.",
+]
+
+["D12.L03"]
+hints = [
+    "Loop over node.children where a binary tree would use left and right.",
+    "BFS takes from the front of a queue and adds children at the back.",
+]
+
+["D12.L04"]
+hints = [
+    "Ask each child for the smallest set of facts the parent needs.",
+    "For the non-adjacent sum, one number per subtree is not enough.",
+    "A longest path turns at some node: there it uses the depth of both sides.",
+]
+
+["D12.Q01"]
+hints = [
+    "What is the depth of an empty tree?",
+    "Use the depths of the two children and add one for the current node.",
+]
+
+["D12.Q02"]
+hints = [
+    "An empty tree contributes nothing.",
+    "Each existing node contributes one plus whatever its subtrees contain.",
+]
+
+["D12.Q03"]
+hints = [
+    "The empty tree sums to zero.",
+    "Add the current value to the two recursive results.",
+]
+
+["D12.Q04"]
+hints = [
+    "A node is constrained by every ancestor, not just its parent.",
+    "Pass the allowed range of values down the recursion.",
+    "Or check that an inorder traversal strictly increases.",
+]
+
+["D12.Q05"]
+hints = [
+    "In a search tree the values tell you which side each target is on.",
+    "Keep descending while both targets are on the same side.",
+]
+
+["D12.Q06"]
+hints = [
+    "In which order does inorder visit a search tree?",
+    "Count visits and stop at k.",
+    "With an explicit stack you can return from the middle of the traversal.",
+]
+
+["D12.Q07"]
+hints = [
+    "Handle the empty tree before reading a value.",
+    "Do not start the running maximum at zero.",
+]
+
+["D12.Q08"]
+hints = [
+    "What should a leaf return?",
+    "max has a default argument for the case with no children.",
+]
+
+["D12.Q09"]
+hints = [
+    "A path has one highest node; consider each node in that role.",
+    "A branch with a negative sum is better left out.",
+    "The parent can only extend one of your two branches.",
+]
+
+["D12.Q10"]
+hints = [
+    "Whether a node is a left child is known by its parent.",
+    "A leaf has neither child.",
+]

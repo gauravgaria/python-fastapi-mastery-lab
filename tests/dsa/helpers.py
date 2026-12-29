@@ -6,8 +6,42 @@ fails instead of passing because it uses nothing forbidden.
 
 import ast
 import inspect
+import random
 import textwrap
 from collections.abc import Callable, Sequence
+
+from dsa.shared import TreeNode
+
+
+def random_tree(
+    generator: random.Random, size: int, *, values: Sequence[int] | None = None
+) -> TreeNode | None:
+    """Build a random binary tree shape; values are unique 0..size-1 unless a pool is given."""
+    if size == 0:
+        return None
+    pick = (lambda i: i) if values is None else (lambda i: generator.choice(values))
+    nodes = [TreeNode(pick(0))]
+    free = [(nodes[0], "left"), (nodes[0], "right")]
+    for index in range(1, size):
+        parent, side = free.pop(generator.randrange(len(free)))
+        node = TreeNode(pick(index))
+        setattr(parent, side, node)
+        nodes.append(node)
+        free += [(node, "left"), (node, "right")]
+    return nodes[0]
+
+
+def tree_adjacency(root: TreeNode | None) -> dict[TreeNode, list[TreeNode]]:
+    """The tree as an undirected graph, for oracles that enumerate every path or subset."""
+    adjacency: dict[TreeNode, list[TreeNode]] = {}
+    stack = [(root, None)] if root is not None else []
+    while stack:
+        node, parent = stack.pop()
+        adjacency[node] = [] if parent is None else [parent]
+        if parent is not None:
+            adjacency[parent].append(node)
+        stack += [(child, node) for child in (node.left, node.right) if child is not None]
+    return adjacency
 
 
 class CountingSequence(Sequence[int]):

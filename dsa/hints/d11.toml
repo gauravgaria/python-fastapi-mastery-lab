@@ -1,0 +1,132 @@
+["D11.Q01"]
+hints = [
+    "How do the sums of two neighbouring windows differ?",
+    "Compute the first window once, then update it by one addition and one subtraction.",
+    "Initialise the best result from the first window, not from zero.",
+]
+
+["D11.Q02"]
+hints = [
+    "Two strings are anagrams when their character counts are equal.",
+    "Keep one table for the pattern and one for the current window.",
+    "When the window moves, add one character and remove one character; do not recount.",
+]
+
+["D11.Q03"]
+hints = [
+    "Equal values are next to each other in sorted data.",
+    "Keep a second index that says where the next distinct value belongs.",
+    "Compare with the last kept value, not with the previous read position after overwriting.",
+]
+
+["D11.Q04"]
+hints = [
+    "Sorting lets two pointers know which way to move.",
+    "For each first value, look for a pair that sums to its negation.",
+    "Skip a first value or left value equal to the one you just used.",
+]
+
+["D11.Q05"]
+hints = [
+    "Look at the smallest and the largest value together.",
+    "If their sum is too small, only moving the left pointer can help.",
+    "Stop when the pointers meet, so one element is never used twice.",
+]
+
+["D11.Q06"]
+hints = [
+    "A traversal of a cyclic list never reaches None.",
+    "Move one reference by one and another by two.",
+    "Compare the nodes themselves, not their values, and only after moving.",
+]
+
+["D11.Q07"]
+hints = [
+    "First find a meeting point exactly as in D11.Q06.",
+    "The distance from head to the entry matches the distance from the meeting point to the entry,",
+    "Advance a pointer from head and one from the meeting point together until they are the same.",
+]
+
+["D11.Q08"]
+hints = [
+    "Each value is a valid index, so you can jump from position to position.",
+    "Starting at index 0, the jumps must eventually repeat: that is a linked list with a cycle.",
+    "The cycle entry, found as in D11.Q07, is the repeated number.",
+]
+
+["D11.Q09"]
+hints = [
+    "Write the sum of a range as one prefix sum minus another.",
+    "While scanning, remember how often each prefix sum has occurred.",
+    "Start the table with prefix sum 0 seen once, and count before recording the current total.",
+]
+
+["D11.Q10"]
+hints = [
+    "Replace every 0 by -1: what sum does a balanced range have then?",
+    "Two positions with the same running total enclose a range that sums to zero.",
+    "Keep the earliest index of each total, and treat total 0 as seen at index -1.",
+]
+
+["D11.Q11"]
+hints = [
+    "What do two prefix sums have in common when their difference is divisible by k?",
+    "Store counts of remainders, not of sums.",
+    "Remainder 0 has been seen once before reading anything.",
+]
+
+["D11.Q12"]
+hints = [
+    "Count first; selection is a second step.",
+    "A sort key may be a tuple, and negating the count reverses only that part.",
+    "heapq.nsmallest(k, iterable, key=...) avoids sorting everything.",
+]
+
+["D11.Q13"]
+hints = [
+    "Record what each character of the first string became.",
+    "Two different characters must not become the same one: check the reverse direction too.",
+    "setdefault returns the existing mapping if there is one.",
+]
+
+["D11.Q14"]
+hints = [
+    "Ask \"where is the first value that is at least target?\".",
+    "Ask the same for the first value greater than target.",
+    "bisect_left and bisect_right answer these two questions.",
+]
+
+["D11.Q15"]
+hints = [
+    "If you knew the day, could you count the groups in one pass?",
+    "Feasibility never turns from yes back to no as the day grows.",
+    "Binary search between the smallest and largest bloom day; keep high when the day works.",
+]
+
+["D11.Q16"]
+hints = [
+    "Fix a distance d and ask whether `count` items fit; greedy placement answers that.",
+    "Sort the positions first.",
+    "Binary search the largest d that fits, rounding the middle up.",
+]
+
+["D11.Q17"]
+hints = [
+    "Sort before choosing; decide which field to sort by.",
+    "Finishing early is better than starting early or being short.",
+    "Take an interval when its start is not before the end of the last one you took.",
+]
+
+["D11.Q18"]
+hints = [
+    "Only the number of trains present matters, not which platform each uses.",
+    "The count can only rise at an arrival.",
+    "Sort both lists and, before each arrival, release all departures that are not later.",
+]
+
+["D11.Q19"]
+hints = [
+    "You do not need to know which path was taken.",
+    "Keep the furthest index reachable so far.",
+    "If you arrive at an index beyond that limit, the answer is False.",
+]

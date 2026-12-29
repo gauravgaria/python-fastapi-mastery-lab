@@ -11,10 +11,14 @@ from collections.abc import Callable, Sequence
 
 
 class CountingSequence(Sequence[int]):
-    """A read-only sequence that counts element reads and refuses slicing."""
+    """A read-only sequence that counts element reads and refuses slicing.
 
-    def __init__(self, values: Sequence[int]) -> None:
+    With `limit`, exceeding it fails at once, so a too slow algorithm cannot hang a test.
+    """
+
+    def __init__(self, values: Sequence[int], *, limit: int | None = None) -> None:
         self._values = values
+        self._limit = limit
         self.reads = 0
 
     def __len__(self) -> int:
@@ -24,6 +28,8 @@ class CountingSequence(Sequence[int]):
         if isinstance(index, slice):
             raise AssertionError("slicing copies the data; use indexes")
         self.reads += 1
+        if self._limit is not None and self.reads > self._limit:
+            raise AssertionError(f"more than {self._limit} element reads")
         return self._values[index]
 
 

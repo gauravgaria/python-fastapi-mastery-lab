@@ -420,3 +420,215 @@ minutes = 15
 priority = "A"
 prerequisites = "D10.L02"
 note = "d10_hashing.md"
+
+[[exercise]]
+id = "D11.Q01"
+package = "d11_patterns"
+stem = "d11_q01_fixed_window_sum"
+title = "Largest sum of a fixed-size window"
+level = "Beginner"
+minutes = 15
+priority = "A"
+prerequisites = "D02.L01"
+note = "d11_sliding_window.md"
+
+[[exercise]]
+id = "D11.Q02"
+package = "d11_patterns"
+stem = "d11_q02_anagram_windows"
+title = "Start positions of anagram windows"
+level = "Intermediate"
+minutes = 30
+priority = "B"
+prerequisites = "D11.Q01, D10.L02"
+note = "d11_sliding_window.md"
+
+[[exercise]]
+id = "D11.Q03"
+package = "d11_patterns"
+stem = "d11_q03_dedupe_sorted"
+title = "Remove duplicates from sorted data in place"
+level = "Beginner"
+minutes = 15
+priority = "A"
+prerequisites = "D02.Q03"
+note = "d11_two_pointers.md"
+variant_of = "C05"
+
+[[exercise]]
+id = "D11.Q04"
+package = "d11_patterns"
+stem = "d11_q04_zero_sum_triplets"
+title = "All unique triplets that sum to zero"
+level = "Advanced"
+minutes = 30
+priority = "B"
+prerequisites = "D11.Q05, D08.L01"
+note = "d11_two_pointers.md"
+
+[[exercise]]
+id = "D11.Q05"
+package = "d11_patterns"
+stem = "d11_q05_two_sum_sorted"
+title = "Two Sum on sorted input"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D02.Q03"
+note = "d11_two_pointers.md"
+variant_of = "C14"
+
+[[exercise]]
+id = "D11.Q06"
+package = "d11_patterns"
+stem = "d11_q06_detect_cycle"
+title = "Detect a cycle in a linked list"
+level = "Intermediate"
+minutes = 15
+priority = "A"
+prerequisites = "D04.Q01"
+note = "d11_fast_slow_pointers.md"
+
+[[exercise]]
+id = "D11.Q07"
+package = "d11_patterns"
+stem = "d11_q07_cycle_entry"
+title = "Find the node where a cycle begins"
+level = "Intermediate"
+minutes = 20
+priority = "B"
+prerequisites = "D11.Q06"
+note = "d11_fast_slow_pointers.md"
+
+[[exercise]]
+id = "D11.Q08"
+package = "d11_patterns"
+stem = "d11_q08_find_repeated_number"
+title = "Find the repeated number without extra space"
+level = "Advanced"
+minutes = 20
+priority = "B"
+prerequisites = "D11.Q07"
+note = "d11_fast_slow_pointers.md"
+variant_of = "C07"
+
+[[exercise]]
+id = "D11.Q09"
+package = "d11_patterns"
+stem = "d11_q09_subarrays_with_sum"
+title = "Count subarrays with a target sum"
+level = "Intermediate"
+minutes = 20
+priority = "A"
+prerequisites = "D10.L02"
+note = "d11_prefix_sums.md"
+
+[[exercise]]
+id = "D11.Q10"
+package = "d11_patterns"
+stem = "d11_q10_longest_balanced_binary"
+title = "Longest subarray with equal zeros and ones"
+level = "Intermediate"
+minutes = 20
+priority = "B"
+prerequisites = "D11.Q09"
+note = "d11_prefix_sums.md"
+
+[[exercise]]
+id = "D11.Q11"
+package = "d11_patterns"
+stem = "d11_q11_divisible_subarrays"
+title = "Count subarrays with a sum divisible by k"
+level = "Intermediate"
+minutes = 25
+priority = "B"
+prerequisites = "D11.Q09"
+note = "d11_prefix_sums.md"
+
+[[exercise]]
+id = "D11.Q12"
+package = "d11_patterns"
+stem = "d11_q12_top_k_frequent"
+title = "The k most frequent items"
+level = "Intermediate"
+minutes = 20
+priority = "B"
+prerequisites = "D10.L02"
+note = "d11_hashing.md"
+
+[[exercise]]
+id = "D11.Q13"
+package = "d11_patterns"
+stem = "d11_q13_isomorphic_strings"
+title = "Isomorphic strings"
+level = "Beginner"
+minutes = 15
+priority = "B"
+prerequisites = "D10.L02"
+note = "d11_hashing.md"
+
+[[exercise]]
+id = "D11.Q14"
+package = "d11_patterns"
+stem = "d11_q14_first_and_last_position"
+title = "First and last position of a value"
+level = "Intermediate"
+minutes = 20
+priority = "A"
+prerequisites = "D07.L02"
+note = "d11_binary_search_patterns.md"
+
+[[exercise]]
+id = "D11.Q15"
+package = "d11_patterns"
+stem = "d11_q15_earliest_group_day"
+title = "Earliest day to form adjacent groups"
+level = "Advanced"
+minutes = 25
+priority = "C"
+prerequisites = "D11.Q14"
+note = "d11_binary_search_patterns.md"
+
+[[exercise]]
+id = "D11.Q16"
+package = "d11_patterns"
+stem = "d11_q16_max_min_distance"
+title = "Maximise the minimum distance between placements"
+level = "Advanced"
+minutes = 25
+priority = "C"
+prerequisites = "D11.Q15"
+note = "d11_binary_search_patterns.md"
+
+[[exercise]]
+id = "D11.Q17"
+package = "d11_patterns"
+stem = "d11_q17_interval_selection"
+title = "Most non-overlapping intervals"
+level = "Intermediate"
+minutes = 20
+priority = "B"
+prerequisites = "D08.L01"
+note = "d11_greedy.md"
+
+[[exercise]]
+id = "D11.Q18"
+package = "d11_patterns"
+stem = "d11_q18_minimum_platforms"
+title = "Fewest platforms for a timetable"
+level = "Intermediate"
+minutes = 25
+priority = "B"
+prerequisites = "D11.Q17"
+note = "d11_greedy.md"
+
+[[exercise]]
+id = "D11.Q19"
+package = "d11_patterns"
+stem = "d11_q19_can_reach_end"
+title = "Can the last position be reached?"
+level = "Intermediate"
+minutes = 15
+priority = "B"
+prerequisites = "D02.L01"
+note = "d11_greedy.md"

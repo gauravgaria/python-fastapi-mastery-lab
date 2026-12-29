@@ -1,5 +1,7 @@
 # Labs
 
-Small, focused experiments, one directory per topic, named after the roadmap phase
-(for example `labs/01_core_python/`). Each lab should be runnable on its own and covered by
-tests in [tests/](../tests/) where it has behaviour worth verifying.
+`questions/` holds the exercises you implement; `solutions/` mirrors it file for file with
+reference implementations. Modules are `p01_...` to `p08_...`.
+
+See the [hands-on curriculum](../docs/roadmap/hands_on_curriculum.md) for every exercise and
+the [README](../README.md#how-to-work-through-an-exercise) for the workflow.

@@ -1,5 +1,10 @@
 # Learning roadmap
 
+- [Hands-on curriculum](hands_on_curriculum.md): 8 practical modules, 40 exercise groups
+- [Curriculum crosswalk](curriculum_crosswalk.md)
+- [Progress](progress.md)
+- [PostgreSQL setup](postgresql_setup.md)
+
 Approved high-level phases. Detailed lesson plans are added per phase when work begins.
 
 | # | Phase | Focus |
@@ -15,4 +20,4 @@ Approved high-level phases. Detailed lesson plans are added per phase when work 
 
 ## Status
 
-All phases: not started. Only the repository foundation exists.
+Practical exercises are built. Learner progress is tracked in [progress.md](progress.md).

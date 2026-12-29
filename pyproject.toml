@@ -6,10 +6,21 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = "MIT"
 license-files = ["LICENSE"]
-dependencies = []
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.170.1",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.11",
+    "pydantic>=2.14.4",
+    "pyjwt>=2.15.1",
+    "python-multipart>=0.0.37",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "uvicorn>=0.58.0",
+]
 
 [dependency-groups]
 dev = [
+    "httpx2>=2.18.4",
     "pytest>=8.3",
     "ruff>=0.8",
 ]
@@ -22,6 +33,7 @@ package = false
 testpaths = ["tests"]
 addopts = "-ra --strict-markers --strict-config"
 pythonpath = ["."]
+markers = ["postgres: needs a local PostgreSQL server (set LAB_POSTGRES_URL)"]
 
 [tool.ruff]
 line-length = 100
@@ -30,3 +42,12 @@ target-version = "py312"
 [tool.ruff.lint]
 # E/F: pycodestyle+pyflakes, I: imports, B: bugbear, UP: pyupgrade, SIM: simplify
 select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# Starter imports and variables stay unused until the learner implements a TODO.
+"labs/questions/**" = ["F401", "F841"]
+"coding_problems/questions/**" = ["F401", "F841"]
+
+[tool.ruff.lint.flake8-bugbear]
+# FastAPI declares parameters through these calls in argument defaults.
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query", "fastapi.Header"]
